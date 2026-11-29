@@ -22,10 +22,12 @@ Engineering student at **Sakarya University**, exploring software development, L
 ## Featured projects
 
 <!-- PROJECTS:START -->
-| Project | Description | Stack |
+
+| Project | Description | Languages |
 | :--- | :--- | :--- |
-| [**Linux Server Dashboard**](https://github.com/aknycL44/linux-server-dashboard) | Browser-based Linux resource monitor showing CPU, RAM, disk usage and active users. | `Bash` `Ubuntu` `Apache` `Cron` |
-| [**Web Programming**](https://github.com/aknycL44/WEB_PROGRAMLAMA) | Sakarya University web programming coursework repository. | Coursework |
+| [**WEB PROGRAMLAMA**](https://github.com/aknycL44/WEB_PROGRAMLAMA) | Sakarya üniversitesi Web programlama dersi projem  | Not detected yet |
+| [**linux server dashboard**](https://github.com/aknycL44/linux-server-dashboard) | Browser-based Linux resource monitoring. | Shell |
+
 <!-- PROJECTS:END -->
 
 ## Tools & technologies
