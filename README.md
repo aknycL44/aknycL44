@@ -21,10 +21,12 @@ Engineering student at **Sakarya University**, exploring software development, L
 
 ## Featured projects
 
+<!-- PROJECTS:START -->
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**Linux Server Dashboard**](https://github.com/aknycL44/linux-server-dashboard) | Browser-based Linux resource monitor showing CPU, RAM, disk usage and active users. | `Bash` `Ubuntu` `Apache` `Cron` |
 | [**Web Programming**](https://github.com/aknycL44/WEB_PROGRAMLAMA) | Sakarya University web programming coursework repository. | Coursework |
+<!-- PROJECTS:END -->
 
 ## Tools & technologies
 
@@ -45,9 +47,11 @@ Engineering student at **Sakarya University**, exploring software development, L
 <div align="center">
 
 <a href="https://github.com/aknycL44#year-list-container">
-  <img src="./assets/activity.svg" width="100%" alt="Public project activity snapshot — 2 projects, 3 commits, 2 active days as of November 29, 2026" />
+  <img src="./assets/activity.svg" width="100%" alt="Public project activity" />
 </a>
 
-<sub>Snapshot of public projects · <a href="https://github.com/aknycL44">View live contributions on GitHub</a></sub>
+<img src="./assets/languages.svg" width="100%" alt="Programming language distribution" />
+
+<sub>Public project activity · <a href="https://github.com/aknycL44">View live contributions on GitHub</a></sub>
 
 </div>
