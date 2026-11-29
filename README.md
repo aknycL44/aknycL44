@@ -40,17 +40,14 @@ Engineering student at **Sakarya University**, exploring software development, L
 
 </div>
 
-## GitHub activity
+## GitHub overview
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aknycL44&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;icon_color=A78BFA" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aknycL44&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=22D3EE" height="165" alt="Languages in public repositories" />
+<a href="https://github.com/aknycL44#year-list-container">
+  <img src="./assets/activity.svg" width="100%" alt="Public project activity snapshot — 2 projects, 3 commits, 2 active days as of November 29, 2026" />
+</a>
 
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aknycL44&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=22d3ee&amp;point=a78bfa&amp;hide_border=true" width="98%" alt="GitHub contribution activity" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=95&amp;section=footer&amp;color=0:0D1117,50:164E63,100:4C1D95" alt="" />
+<sub>Snapshot of public projects · <a href="https://github.com/aknycL44">View live contributions on GitHub</a></sub>
 
 </div>
