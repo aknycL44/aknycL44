@@ -25,7 +25,7 @@ Engineering student at **Sakarya University**, exploring software development, L
 
 | Project | Description | Languages |
 | :--- | :--- | :--- |
-| [**WEB PROGRAMLAMA**](https://github.com/aknycL44/WEB_PROGRAMLAMA) | Sakarya üniversitesi Web programlama dersi projem  | Not detected yet |
+| [**WEB PROGRAMLAMA**](https://github.com/aknycL44/WEB_PROGRAMLAMA) | Sakarya üniversitesi Web programlama dersi projem  | C#, HTML, JavaScript, PowerShell |
 | [**linux server dashboard**](https://github.com/aknycL44/linux-server-dashboard) | Browser-based Linux resource monitoring. | Shell |
 
 <!-- PROJECTS:END -->
