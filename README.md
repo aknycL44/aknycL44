@@ -25,8 +25,8 @@ Engineering student at **Sakarya University**, exploring software development, L
 
 | Project | Description | Languages |
 | :--- | :--- | :--- |
-| [**ABRA 2026 Yazilim Egitimleri**](https://github.com/aknycL44/ABRA-2026-Yazilim-Egitimleri) | ABRA 2026 yazılım eğitimleri: algoritmalar, Python projeleri, PyQt5 ve ZeroMQ uygulamaları | Python |
 | [**WEB PROGRAMLAMA**](https://github.com/aknycL44/WEB_PROGRAMLAMA) | Sakarya üniversitesi Web programlama dersi projem  | C#, HTML, JavaScript, PowerShell |
+| [**ABRA 2026 Yazilim Egitimleri**](https://github.com/aknycL44/ABRA-2026-Yazilim-Egitimleri) | ABRA 2026 yazılım eğitimleri: algoritmalar, Python projeleri, PyQt5 ve ZeroMQ uygulamaları | Python |
 | [**Yapay ZEKA DEV REPOSU**](https://github.com/aknycL44/Yapay-ZEKA-DEV-REPOSU) | Sakarya üniversitesi Yapay zekaya giriş dersi için ödevimiz olan projenin kodlarını içermektedi | C# |
 | [**linux server dashboard**](https://github.com/aknycL44/linux-server-dashboard) | Browser-based Linux resource monitoring. | Shell |
 
